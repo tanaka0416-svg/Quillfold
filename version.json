@@ -1,18 +1,16 @@
 {
   "name": "QuillFold PDF",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "released": "2026-12-20",
   "notes": [
-    "從檔案直接開啟：Windows 檔案總管右鍵「開啟檔案」清單出現翎頁 PDF（PDF、圖片、Word、Excel、PowerPoint、CSV、TXT）",
-    "電腦安裝版（PWA）可設為檔案開啟方式；Android 可從「分享」選單把檔案傳給翎頁 PDF",
-    "拖曳或開啟 Office 檔、多個混合檔案時自動轉換並合併",
-    "修正：PWA 更新說明需一併覆蓋 sw.js；離線快取改為主程式優先取用新版"
+    "修正：Windows「開啟檔案」清單沒有出現翎頁 PDF（原因：Windows 依執行檔區分程式，指向 Edge 會被併入「Microsoft Edge」）。改為安裝時在本機產生專屬啟動器 QuillFold.exe",
+    "檔名含 #、% 等特殊字元也能正確開啟"
   ],
   "online_url": "https://claude.ai/artifact/YYKWVH7xrmSU9N8LEA14sD",
-  "source_url": "https://raw.githubusercontent.com/tanaka0416-svg/Quillfold/main/QuillFold-src-v1.2.0.html",
+  "source_url": "https://raw.githubusercontent.com/tanaka0416-svg/Quillfold/main/QuillFold-src-v1.2.1.html",
   "download_url": "https://raw.githubusercontent.com/tanaka0416-svg/Quillfold/main/index.html",
   "modules": {
-    "core": "1.2.0",
+    "core": "1.2.1",
     "viewer": "1.1.0",
     "annotate": "1.1.0",
     "edit": "1.0.0",
@@ -26,8 +24,8 @@
     "redact": "1.0.0",
     "compare": "1.0.0",
     "batch": "1.0.0",
-    "install": "1.2.0",
-    "openwith": "1.0.0",
+    "install": "1.2.1",
+    "openwith": "1.0.1",
     "update": "1.1.0"
   },
   "pages_url": "https://tanaka0416-svg.github.io/Quillfold/"
