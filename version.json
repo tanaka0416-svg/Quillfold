@@ -1,0 +1,37 @@
+{
+  "name": "QuillFold PDF",
+  "version": "1.1.0",
+  "released": "2026-12-20",
+  "notes": [
+    "編輯 PDF 原有文字（就地編輯，原文字隱藏不留白框）",
+    "OCR 掃描辨識（繁中＋英文，完全離線，產生可搜尋 PDF）",
+    "Office（Word／Excel／PowerPoint／CSV／TXT）轉 PDF，文字可搜尋",
+    "憑證式數位簽章、建立自簽憑證、驗證簽章",
+    "中文字型支援 .ttc 字型集合與系統字型",
+    "Windows 桌面捷徑版、手機平板可安裝版（PWA）與軟體圖示",
+    "免安裝版與線上版同步更新機制",
+    "加值：註解清單與 CSV 匯出、選取文字標示、超連結、書籤編輯、多頁合一、調整頁面尺寸、附件、勾選符號、量測、雙指縮放、修復 PDF、掃描檔提示"
+  ],
+  "online_url": "https://claude.ai/artifact/YYKWVH7xrmSU9N8LEA14sD",
+  "source_url": "https://raw.githubusercontent.com/tanaka0416-svg/Quillfold/main/QuillFold-src-v1.1.0.html",
+  "download_url": "https://raw.githubusercontent.com/tanaka0416-svg/Quillfold/main/index.html",
+  "modules": {
+    "core": "1.1.0",
+    "viewer": "1.1.0",
+    "annotate": "1.1.0",
+    "edit": "1.0.0",
+    "pages": "1.1.0",
+    "convert": "1.1.0",
+    "ocr": "1.0.0",
+    "office": "1.0.0",
+    "forms": "1.1.0",
+    "sign": "1.0.0",
+    "security": "1.0.0",
+    "redact": "1.0.0",
+    "compare": "1.0.0",
+    "batch": "1.0.0",
+    "install": "1.0.0",
+    "update": "1.1.0"
+  },
+  "pages_url": "https://tanaka0416-svg.github.io/Quillfold/"
+}
