@@ -1,6 +1,36 @@
 {
   "name": "QuillFold PDF",
-  "version": "1.3.0",
-  "released": "2026-12-29",
-  "online_url": "https://claude.ai/artifact/YYKWVH7xrmSU9N8LEA14sD"
+  "version": "1.4.0",
+  "released": "2026-12-20",
+  "notes": [
+    "文字：修改原表格文字或新增文字時，自動對應原表格的字型、字級、粗斜體與顏色（偵測原 PDF 字型名稱，含 Big5 中文字型名）",
+    "文字：「對應原表格格式」按鈕與「統一格式到其他文字」（本頁或全部頁面），色票新增「文件中的文字顏色」",
+    "文字：支援直式與橫式（編輯原文字、新增文字、文字方塊），直式標點自動轉為直排字形",
+    "滑鼠拖曳：任何工具下按住文字、註解、遮蔽框直接拖曳即可移動；編輯原文字時可直接拖曳原文字搬移位置",
+    "滑鼠縮放：拖曳四角控制點即可等比例放大縮小原文字、新增文字、文字方塊與手寫筆跡；編輯中可按住右下角拖曳調整字級、左上角拖曳移動",
+    "取色更準確：原文字顏色排除反鋸齒中間色並吸附純黑"
+  ],
+  "online_url": "https://claude.ai/artifact/YYKWVH7xrmSU9N8LEA14sD",
+  "source_url": "https://raw.githubusercontent.com/tanaka0416-svg/Quillfold/main/QuillFold-src-v1.4.0.html",
+  "download_url": "https://raw.githubusercontent.com/tanaka0416-svg/Quillfold/main/index.html",
+  "modules": {
+    "core": "1.4.0",
+    "viewer": "1.1.0",
+    "annotate": "1.3.0",
+    "edit": "1.2.0",
+    "pages": "1.1.0",
+    "convert": "1.1.0",
+    "ocr": "1.0.0",
+    "office": "1.0.0",
+    "forms": "1.2.0",
+    "sign": "1.0.0",
+    "security": "1.0.0",
+    "redact": "1.1.0",
+    "compare": "1.0.0",
+    "batch": "1.0.0",
+    "install": "1.2.1",
+    "openwith": "1.0.1",
+    "update": "1.1.0"
+  },
+  "pages_url": "https://tanaka0416-svg.github.io/Quillfold/"
 }
