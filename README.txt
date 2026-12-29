@@ -1,4 +1,4 @@
-﻿翎頁 PDF（QuillFold PDF）v1.4.0　手機／平板／電腦可安裝網頁版（PWA）
+﻿翎頁 PDF（QuillFold PDF）v1.5.0　手機／平板／電腦可安裝網頁版（PWA）
 
 【架設（免費，一次即可）】
 1. 在 GitHub 建立公開儲存庫（例如 quillfold），把本資料夾內所有檔案上傳到根目錄。
