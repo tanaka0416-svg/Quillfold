@@ -1,32 +1,6 @@
 {
   "name": "QuillFold PDF",
-  "version": "1.2.1",
-  "released": "2026-12-20",
-  "notes": [
-    "修正：Windows「開啟檔案」清單沒有出現翎頁 PDF（原因：Windows 依執行檔區分程式，指向 Edge 會被併入「Microsoft Edge」）。改為安裝時在本機產生專屬啟動器 QuillFold.exe",
-    "檔名含 #、% 等特殊字元也能正確開啟"
-  ],
-  "online_url": "https://claude.ai/artifact/YYKWVH7xrmSU9N8LEA14sD",
-  "source_url": "https://raw.githubusercontent.com/tanaka0416-svg/Quillfold/main/QuillFold-src-v1.2.1.html",
-  "download_url": "https://raw.githubusercontent.com/tanaka0416-svg/Quillfold/main/index.html",
-  "modules": {
-    "core": "1.2.1",
-    "viewer": "1.1.0",
-    "annotate": "1.1.0",
-    "edit": "1.0.0",
-    "pages": "1.1.0",
-    "convert": "1.1.0",
-    "ocr": "1.0.0",
-    "office": "1.0.0",
-    "forms": "1.1.0",
-    "sign": "1.0.0",
-    "security": "1.0.0",
-    "redact": "1.0.0",
-    "compare": "1.0.0",
-    "batch": "1.0.0",
-    "install": "1.2.1",
-    "openwith": "1.0.1",
-    "update": "1.1.0"
-  },
-  "pages_url": "https://tanaka0416-svg.github.io/Quillfold/"
+  "version": "1.3.0",
+  "released": "2026-12-29",
+  "online_url": "https://claude.ai/artifact/YYKWVH7xrmSU9N8LEA14sD"
 }
